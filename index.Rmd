@@ -66,12 +66,6 @@ include_graphics("./img/evol_bal.svg")
 - **Increases** diversity within populations
 - Explains apparent diversity among individuals in population
 
-## Genome signature of balancing selection
-
-```{r, out.width = "100%", fig.align='center'}
-include_graphics("./img/expect_all.png")
-```
-
 ## Vulnerable to loss of genetic diversity
 
 ```{r, out.width = "100%", out.height=500, dpi = 300, echo = FALSE, fig.cap=""}
@@ -86,7 +80,6 @@ include_graphics("./img/expect_all.png")
 - Suggested in golden lancehead (single population)
 - No studies of **true vipers** or elapids
 - Loss of adaptive toxin diversity (one study)
-
 
 ```{r, out.width = "80%", fig.align='center'}
 include_graphics("./img/20260521_114805.jpg")
@@ -155,15 +148,16 @@ include_graphics("./img/pla2.png")
 include_graphics("./img/pla2_bal.png")
 ```
 
-## Current state of knowledge  {.columns-2}
+## Conclusions {.columns-2}
 
 - Growing recognition of balancing selection
-- 2 comprehensive studies, both on rattlesnakes
   - **Confirmed in adders**
 - Does positive selection act at all?
   - **Yes, PLA<sub>2</sub>s under positive selection**
 - Loss of adaptive toxin diversity
   - **Several differences in most inbred population**
+
+**Multiple modes of selection can operate side by side within a single population**
 
 ```{r, out.width = "80%", fig.align='center'}
 include_graphics("./img/20260521_114805.jpg")
