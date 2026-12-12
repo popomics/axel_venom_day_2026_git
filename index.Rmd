@@ -1,6 +1,6 @@
 ---
 title: "Multiple evolutionary paths to a venom: Toxin gene evolution in the adder"
-subtitle: "Dr. Axel Barlow"
+subtitle: "Dr. Lol, Bare Wax"
 author: "Bangor University"
 date: "email: a.barlow@bangor.ac.uk"
 output:
